@@ -1,5 +1,16 @@
 # SoloFactory
 
+> [!IMPORTANT]
+> **Project discontinued: a failed experiment in agentic software engineering.**
+>
+> SoloFactory was an attempt to reproduce the structure of a software development team through an outer agent harness, combining hierarchical delegation, specification-driven development, human approvals and evidence-based verification.
+>
+> In practice, the orchestration overhead and token consumption were too high to justify the approach. Coordinating multiple agents, maintaining shared context and enforcing elaborate workflows introduced additional complexity and inference costs. As foundation models and their native agent harnesses become more capable, I expect much of this orchestration to become redundant.
+>
+> The main lesson is that a more elaborate harness does not necessarily produce a more effective agent. Its complexity and cost must be justified by measurable improvements in reliability and task completion.
+>
+> Development has been discontinued. This repository remains available as a record of the experiment and its architectural decisions, not as a maintained or recommended development tool.
+
 An adaptive agentic development methodology bridging vibe coding and spec-driven development through human-defined intent, autonomous execution, evidence-based verification, and continuously evolving harnesses.
 
 Humans establish intent. Agents determine execution. Verification establishes correctness. Evidence improves the harness.
